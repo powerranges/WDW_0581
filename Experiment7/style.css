@@ -1,55 +1,48 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 20px;
-}
-
 /* Block Example */
-.block-menu a {
+header {
   display: block;
-  background-color:blue;
-  color: white;
+  background: lightgray;
   padding: 10px;
-  margin: 5px 0;
-  text-decoration: none;
+  text-align: center;
 }
 
 /* Inline Example */
-.inline-menu a {
+header span {
   display: inline;
-  background-color: green;
-  color: white;
-  padding: 5px;
-  margin: 5px;
-  text-decoration: none;
+  color: red;
 }
 
-/* Inline-Block Example */
-.inline-block-menu a {
+/* Inline-block Navigation */
+.inline-block-menu ul {
+  list-style: none;
+  padding: 0;
+}
+.inline-block-menu li {
   display: inline-block;
-  background-color: red;
-  color: white;
-  height: 50px;
-  width: 120px;
-  padding: 10px 15px;
-  margin: 5px;
+  margin-right: 10px;
+}
+.inline-block-menu a {
   text-decoration: none;
+  padding: 5px;
+  background: lightblue;
 }
 
-/* Float Example */
+/* Float Navigation */
+.float-menu ul {
+  list-style: none;
+  padding: 0;
+}
+.float-menu li {
+  float: left;
+  margin-right: 10px;
+}
 .float-menu a {
-  float: right;
-  background-color: orange;
-  color: white;
-  padding: 10px 15px;
-  margin: 5px;
   text-decoration: none;
+  padding: 5px;
+  background: lightgreen;
 }
 
 /* Clear Example */
-.clear-example {
-  clear: both;       /* This stops floating elements */
-  background-color: #f4f4f4;
-  padding: 10px;
-  margin-top: 20px;
-  border: 1px solid #ccc;
+.clear {
+  clear: both;
 }
